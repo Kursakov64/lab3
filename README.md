@@ -55,4 +55,8 @@ cd lab3
 dotnet run --project "Laba 3/Laba 3.csproj"
 ```
 
+## Схема Гномьей сортировки
+
+[Гномья сортировка](https://github.com/Kursakov64/lab3/blob/main/GnomeSort.png).
+
 
